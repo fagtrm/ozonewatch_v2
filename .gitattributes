@@ -1,0 +1,4 @@
+# Сохранённые метрики привязаны к SHA-256 исходных байтов архивной выписки.
+/dataset/processed/nasa_area_2005_2025.csv text eol=lf
+/dataset/RAW/nasa_area_*.txt text eol=lf
+*.ipynb text eol=lf

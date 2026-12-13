@@ -1,0 +1,34 @@
+# Локальные окружения, кэш Python и папки сборки.
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Рабочие материалы и результат локальных запусков.
+/OzoneWatch_v2.ipynb
+/test1.ipynb
+/PLAN.md
+/runs/
+
+# В Git храним входные таблицы за 2005–2025 годы. Веса и производные CSV остаются локально.
+/models/*
+!/models/README.md
+*.safetensors
+/dataset/RAW/*
+!/dataset/RAW/README.md
+!/dataset/RAW/nasa_area_200[5-9].txt
+!/dataset/RAW/nasa_area_201[0-9].txt
+!/dataset/RAW/nasa_area_202[0-5].txt
+/dataset/processed/
+
+# Локальные настройки и переменные окружения.
+/.vscode/
+.env
+.env.*

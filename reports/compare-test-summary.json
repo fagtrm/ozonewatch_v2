@@ -1,0 +1,632 @@
+{
+  "split": "test",
+  "context_days": 90,
+  "model": {
+    "chronos": {
+      "id": "amazon/chronos-2",
+      "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+      "chronos_forecasting": "2.3.2",
+      "torch": "2.15.0",
+      "pandas": "3.1.2",
+      "device": "cpu"
+    },
+    "bolt": {
+      "id": "amazon/chronos-bolt-tiny",
+      "revision": "a0e552de83495b5c28c14c71c374f3e33280b340",
+      "chronos_forecasting": "2.3.2",
+      "torch": "2.15.0",
+      "pandas": "3.1.2",
+      "device": "cpu"
+    }
+  },
+  "season": "August–November",
+  "metrics": [
+    {
+      "method": "persistence",
+      "horizon_day": null,
+      "n_pairs": 2513,
+      "mae_mkm2": 1.7932590529247912,
+      "rmse_mkm2": 2.521511620352329,
+      "n_target_dates": 359
+    },
+    {
+      "method": "seasonal",
+      "horizon_day": null,
+      "n_pairs": 2513,
+      "mae_mkm2": 3.17516713091922,
+      "rmse_mkm2": 4.04820985059186,
+      "n_target_dates": 359
+    },
+    {
+      "method": "chronos",
+      "horizon_day": null,
+      "n_pairs": 2513,
+      "mae_mkm2": 1.960193973515632,
+      "rmse_mkm2": 2.7833095883960004,
+      "n_target_dates": 359,
+      "coverage80": 0.7206526064464783,
+      "mean_width80_mkm2": 5.609440728968659
+    },
+    {
+      "method": "bolt",
+      "horizon_day": null,
+      "n_pairs": 2513,
+      "mae_mkm2": 1.9626448361653877,
+      "rmse_mkm2": 2.806392627715683,
+      "n_target_dates": 359,
+      "coverage80": 0.8137684042976522,
+      "mean_width80_mkm2": 6.514865014564218
+    },
+    {
+      "method": "persistence",
+      "horizon_day": 1,
+      "n_pairs": 359,
+      "mae_mkm2": 0.7650139275766016,
+      "rmse_mkm2": 1.0376100136322761,
+      "n_target_dates": 359
+    },
+    {
+      "method": "seasonal",
+      "horizon_day": 1,
+      "n_pairs": 359,
+      "mae_mkm2": 3.17516713091922,
+      "rmse_mkm2": 4.04820985059186,
+      "n_target_dates": 359
+    },
+    {
+      "method": "chronos",
+      "horizon_day": 1,
+      "n_pairs": 359,
+      "mae_mkm2": 0.7887517160040256,
+      "rmse_mkm2": 1.0942911271516227,
+      "n_target_dates": 359,
+      "coverage80": 0.8356545961002786,
+      "mean_width80_mkm2": 3.0114439164488096
+    },
+    {
+      "method": "bolt",
+      "horizon_day": 1,
+      "n_pairs": 359,
+      "mae_mkm2": 0.8645856752248693,
+      "rmse_mkm2": 1.2037128330513662,
+      "n_target_dates": 359,
+      "coverage80": 0.9108635097493036,
+      "mean_width80_mkm2": 4.0339342503494535
+    },
+    {
+      "method": "persistence",
+      "horizon_day": 3,
+      "n_pairs": 359,
+      "mae_mkm2": 1.6220334261838438,
+      "rmse_mkm2": 2.1834619593969813,
+      "n_target_dates": 359
+    },
+    {
+      "method": "seasonal",
+      "horizon_day": 3,
+      "n_pairs": 359,
+      "mae_mkm2": 3.17516713091922,
+      "rmse_mkm2": 4.04820985059186,
+      "n_target_dates": 359
+    },
+    {
+      "method": "chronos",
+      "horizon_day": 3,
+      "n_pairs": 359,
+      "mae_mkm2": 1.7558202360491566,
+      "rmse_mkm2": 2.377049105360625,
+      "n_target_dates": 359,
+      "coverage80": 0.6991643454038997,
+      "mean_width80_mkm2": 5.011159805617293
+    },
+    {
+      "method": "bolt",
+      "horizon_day": 3,
+      "n_pairs": 359,
+      "mae_mkm2": 1.8215096607712982,
+      "rmse_mkm2": 2.456319702181397,
+      "n_target_dates": 359,
+      "coverage80": 0.7771587743732591,
+      "mean_width80_mkm2": 5.963875424604562
+    },
+    {
+      "method": "persistence",
+      "horizon_day": 7,
+      "n_pairs": 359,
+      "mae_mkm2": 2.5478830083565462,
+      "rmse_mkm2": 3.3777146515668655,
+      "n_target_dates": 359
+    },
+    {
+      "method": "seasonal",
+      "horizon_day": 7,
+      "n_pairs": 359,
+      "mae_mkm2": 3.17516713091922,
+      "rmse_mkm2": 4.04820985059186,
+      "n_target_dates": 359
+    },
+    {
+      "method": "chronos",
+      "horizon_day": 7,
+      "n_pairs": 359,
+      "mae_mkm2": 2.7765635116850764,
+      "rmse_mkm2": 3.7496548604065625,
+      "n_target_dates": 359,
+      "coverage80": 0.6740947075208914,
+      "mean_width80_mkm2": 7.7031844729417545
+    },
+    {
+      "method": "bolt",
+      "horizon_day": 7,
+      "n_pairs": 359,
+      "mae_mkm2": 2.714510691243128,
+      "rmse_mkm2": 3.732366272042403,
+      "n_target_dates": 359,
+      "coverage80": 0.7938718662952646,
+      "mean_width80_mkm2": 8.437233526685112
+    }
+  ],
+  "years": {
+    "2023": {
+      "coverage": {
+        "possible_origins": 128,
+        "calculated_origins": 128
+      },
+      "metrics": [
+        {
+          "method": "persistence",
+          "horizon_day": null,
+          "n_pairs": 854,
+          "mae_mkm2": 1.6357377049180328,
+          "rmse_mkm2": 2.294148702019754,
+          "n_target_dates": 122
+        },
+        {
+          "method": "seasonal",
+          "horizon_day": null,
+          "n_pairs": 854,
+          "mae_mkm2": 2.248606557377049,
+          "rmse_mkm2": 2.9653006924629604,
+          "n_target_dates": 122
+        },
+        {
+          "method": "chronos",
+          "horizon_day": null,
+          "n_pairs": 854,
+          "mae_mkm2": 1.7465910431526306,
+          "rmse_mkm2": 2.439236072698443,
+          "n_target_dates": 122,
+          "coverage80": 0.7423887587822015,
+          "mean_width80_mkm2": 5.156955747016699
+        },
+        {
+          "method": "bolt",
+          "horizon_day": null,
+          "n_pairs": 854,
+          "mae_mkm2": 1.7278277799061366,
+          "rmse_mkm2": 2.4532570943542886,
+          "n_target_dates": 122,
+          "coverage80": 0.84192037470726,
+          "mean_width80_mkm2": 6.324566102697922
+        },
+        {
+          "method": "persistence",
+          "horizon_day": 1,
+          "n_pairs": 122,
+          "mae_mkm2": 0.679344262295082,
+          "rmse_mkm2": 0.8666933581429941,
+          "n_target_dates": 122
+        },
+        {
+          "method": "seasonal",
+          "horizon_day": 1,
+          "n_pairs": 122,
+          "mae_mkm2": 2.248606557377049,
+          "rmse_mkm2": 2.9653006924629604,
+          "n_target_dates": 122
+        },
+        {
+          "method": "chronos",
+          "horizon_day": 1,
+          "n_pairs": 122,
+          "mae_mkm2": 0.7219168192050496,
+          "rmse_mkm2": 0.9498762641836287,
+          "n_target_dates": 122,
+          "coverage80": 0.8360655737704918,
+          "mean_width80_mkm2": 2.7738266587257385
+        },
+        {
+          "method": "bolt",
+          "horizon_day": 1,
+          "n_pairs": 122,
+          "mae_mkm2": 0.7442598485751231,
+          "rmse_mkm2": 0.9626202445922165,
+          "n_target_dates": 122,
+          "coverage80": 0.9344262295081968,
+          "mean_width80_mkm2": 3.8497880098761104
+        },
+        {
+          "method": "persistence",
+          "horizon_day": 3,
+          "n_pairs": 122,
+          "mae_mkm2": 1.4935245901639345,
+          "rmse_mkm2": 1.9225812993106473,
+          "n_target_dates": 122
+        },
+        {
+          "method": "seasonal",
+          "horizon_day": 3,
+          "n_pairs": 122,
+          "mae_mkm2": 2.248606557377049,
+          "rmse_mkm2": 2.9653006924629604,
+          "n_target_dates": 122
+        },
+        {
+          "method": "chronos",
+          "horizon_day": 3,
+          "n_pairs": 122,
+          "mae_mkm2": 1.6495009208800364,
+          "rmse_mkm2": 2.126673401920449,
+          "n_target_dates": 122,
+          "coverage80": 0.7377049180327869,
+          "mean_width80_mkm2": 4.5420897717847195
+        },
+        {
+          "method": "bolt",
+          "horizon_day": 3,
+          "n_pairs": 122,
+          "mae_mkm2": 1.65391135423887,
+          "rmse_mkm2": 2.115641496672798,
+          "n_target_dates": 122,
+          "coverage80": 0.7950819672131147,
+          "mean_width80_mkm2": 5.670069412374105
+        },
+        {
+          "method": "persistence",
+          "horizon_day": 7,
+          "n_pairs": 122,
+          "mae_mkm2": 2.375081967213115,
+          "rmse_mkm2": 3.1435252217331,
+          "n_target_dates": 122
+        },
+        {
+          "method": "seasonal",
+          "horizon_day": 7,
+          "n_pairs": 122,
+          "mae_mkm2": 2.248606557377049,
+          "rmse_mkm2": 2.9653006924629604,
+          "n_target_dates": 122
+        },
+        {
+          "method": "chronos",
+          "horizon_day": 7,
+          "n_pairs": 122,
+          "mae_mkm2": 2.3558072821820373,
+          "rmse_mkm2": 3.2061684122517153,
+          "n_target_dates": 122,
+          "coverage80": 0.7131147540983607,
+          "mean_width80_mkm2": 7.211836260850312
+        },
+        {
+          "method": "bolt",
+          "horizon_day": 7,
+          "n_pairs": 122,
+          "mae_mkm2": 2.3783847741807094,
+          "rmse_mkm2": 3.2739019141835994,
+          "n_target_dates": 122,
+          "coverage80": 0.8278688524590164,
+          "mean_width80_mkm2": 8.436471739753348
+        }
+      ]
+    },
+    "2024": {
+      "coverage": {
+        "possible_origins": 128,
+        "calculated_origins": 128
+      },
+      "metrics": [
+        {
+          "method": "persistence",
+          "horizon_day": null,
+          "n_pairs": 854,
+          "mae_mkm2": 1.578559718969555,
+          "rmse_mkm2": 2.287948648111107,
+          "n_target_dates": 122
+        },
+        {
+          "method": "seasonal",
+          "horizon_day": null,
+          "n_pairs": 854,
+          "mae_mkm2": 3.08827868852459,
+          "rmse_mkm2": 3.6407183807414785,
+          "n_target_dates": 122
+        },
+        {
+          "method": "chronos",
+          "horizon_day": null,
+          "n_pairs": 854,
+          "mae_mkm2": 1.804758314522947,
+          "rmse_mkm2": 2.6037726709044064,
+          "n_target_dates": 122,
+          "coverage80": 0.6861826697892272,
+          "mean_width80_mkm2": 4.916683955305634
+        },
+        {
+          "method": "bolt",
+          "horizon_day": null,
+          "n_pairs": 854,
+          "mae_mkm2": 1.8357455022139277,
+          "rmse_mkm2": 2.72096712639193,
+          "n_target_dates": 122,
+          "coverage80": 0.7775175644028103,
+          "mean_width80_mkm2": 5.610229947929221
+        },
+        {
+          "method": "persistence",
+          "horizon_day": 1,
+          "n_pairs": 122,
+          "mae_mkm2": 0.6312295081967213,
+          "rmse_mkm2": 0.9206354719057633,
+          "n_target_dates": 122
+        },
+        {
+          "method": "seasonal",
+          "horizon_day": 1,
+          "n_pairs": 122,
+          "mae_mkm2": 3.08827868852459,
+          "rmse_mkm2": 3.6407183807414785,
+          "n_target_dates": 122
+        },
+        {
+          "method": "chronos",
+          "horizon_day": 1,
+          "n_pairs": 122,
+          "mae_mkm2": 0.7255879479097049,
+          "rmse_mkm2": 1.0635340065891166,
+          "n_target_dates": 122,
+          "coverage80": 0.819672131147541,
+          "mean_width80_mkm2": 2.6650253076900223
+        },
+        {
+          "method": "bolt",
+          "horizon_day": 1,
+          "n_pairs": 122,
+          "mae_mkm2": 0.7935159304628119,
+          "rmse_mkm2": 1.1924659008709366,
+          "n_target_dates": 122,
+          "coverage80": 0.8688524590163934,
+          "mean_width80_mkm2": 3.5034030467027524
+        },
+        {
+          "method": "persistence",
+          "horizon_day": 3,
+          "n_pairs": 122,
+          "mae_mkm2": 1.327950819672131,
+          "rmse_mkm2": 1.8660546176533992,
+          "n_target_dates": 122
+        },
+        {
+          "method": "seasonal",
+          "horizon_day": 3,
+          "n_pairs": 122,
+          "mae_mkm2": 3.08827868852459,
+          "rmse_mkm2": 3.6407183807414785,
+          "n_target_dates": 122
+        },
+        {
+          "method": "chronos",
+          "horizon_day": 3,
+          "n_pairs": 122,
+          "mae_mkm2": 1.5253982629956768,
+          "rmse_mkm2": 2.1006596119850713,
+          "n_target_dates": 122,
+          "coverage80": 0.6639344262295082,
+          "mean_width80_mkm2": 4.317169830447337
+        },
+        {
+          "method": "bolt",
+          "horizon_day": 3,
+          "n_pairs": 122,
+          "mae_mkm2": 1.5913982060893637,
+          "rmse_mkm2": 2.243535288726483,
+          "n_target_dates": 122,
+          "coverage80": 0.7704918032786885,
+          "mean_width80_mkm2": 5.130607000139893
+        },
+        {
+          "method": "persistence",
+          "horizon_day": 7,
+          "n_pairs": 122,
+          "mae_mkm2": 2.429098360655738,
+          "rmse_mkm2": 3.208866941644718,
+          "n_target_dates": 122
+        },
+        {
+          "method": "seasonal",
+          "horizon_day": 7,
+          "n_pairs": 122,
+          "mae_mkm2": 3.08827868852459,
+          "rmse_mkm2": 3.6407183807414785,
+          "n_target_dates": 122
+        },
+        {
+          "method": "chronos",
+          "horizon_day": 7,
+          "n_pairs": 122,
+          "mae_mkm2": 2.712878470191213,
+          "rmse_mkm2": 3.6800563275328027,
+          "n_target_dates": 122,
+          "coverage80": 0.6065573770491803,
+          "mean_width80_mkm2": 6.8211923636129645
+        },
+        {
+          "method": "bolt",
+          "horizon_day": 7,
+          "n_pairs": 122,
+          "mae_mkm2": 2.729357701801374,
+          "rmse_mkm2": 3.787577054989742,
+          "n_target_dates": 122,
+          "coverage80": 0.7459016393442623,
+          "mean_width80_mkm2": 7.24554409782906
+        }
+      ]
+    },
+    "2025": {
+      "coverage": {
+        "possible_origins": 128,
+        "calculated_origins": 128,
+        "excluded_technical_example": 49
+      },
+      "metrics": [
+        {
+          "method": "persistence",
+          "horizon_day": null,
+          "n_pairs": 805,
+          "mae_mkm2": 2.1881366459627327,
+          "rmse_mkm2": 2.9514838672494115,
+          "n_target_dates": 115
+        },
+        {
+          "method": "seasonal",
+          "horizon_day": null,
+          "n_pairs": 805,
+          "mae_mkm2": 4.250304347826087,
+          "rmse_mkm2": 5.26964793395404,
+          "n_target_dates": 115
+        },
+        {
+          "method": "chronos",
+          "horizon_day": null,
+          "n_pairs": 805,
+          "mae_mkm2": 2.351695781353838,
+          "rmse_mkm2": 3.2679018994259654,
+          "n_target_dates": 115,
+          "coverage80": 0.7341614906832298,
+          "mean_width80_mkm2": 6.824392852316732
+        },
+        {
+          "method": "bolt",
+          "horizon_day": null,
+          "n_pairs": 805,
+          "mae_mkm2": 2.3463787457802283,
+          "rmse_mkm2": 3.2167040216393863,
+          "n_target_dates": 115,
+          "coverage80": 0.822360248447205,
+          "mean_width80_mkm2": 7.676447148278633
+        },
+        {
+          "method": "persistence",
+          "horizon_day": 1,
+          "n_pairs": 115,
+          "mae_mkm2": 0.9978260869565216,
+          "rmse_mkm2": 1.290322170757298,
+          "n_target_dates": 115
+        },
+        {
+          "method": "seasonal",
+          "horizon_day": 1,
+          "n_pairs": 115,
+          "mae_mkm2": 4.250304347826087,
+          "rmse_mkm2": 5.26964793395404,
+          "n_target_dates": 115
+        },
+        {
+          "method": "chronos",
+          "horizon_day": 1,
+          "n_pairs": 115,
+          "mae_mkm2": 0.9266633431082185,
+          "rmse_mkm2": 1.2574015768313245,
+          "n_target_dates": 115,
+          "coverage80": 0.8521739130434782,
+          "mean_width80_mkm2": 3.631029792194781
+        },
+        {
+          "method": "bolt",
+          "horizon_day": 1,
+          "n_pairs": 115,
+          "mae_mkm2": 1.0676314118530439,
+          "rmse_mkm2": 1.4253395668454372,
+          "n_target_dates": 115,
+          "coverage80": 0.9304347826086956,
+          "mean_width80_mkm2": 4.792113799763762
+        },
+        {
+          "method": "persistence",
+          "horizon_day": 3,
+          "n_pairs": 115,
+          "mae_mkm2": 2.0703478260869566,
+          "rmse_mkm2": 2.695826565186495,
+          "n_target_dates": 115
+        },
+        {
+          "method": "seasonal",
+          "horizon_day": 3,
+          "n_pairs": 115,
+          "mae_mkm2": 4.250304347826087,
+          "rmse_mkm2": 5.26964793395404,
+          "n_target_dates": 115
+        },
+        {
+          "method": "chronos",
+          "horizon_day": 3,
+          "n_pairs": 115,
+          "mae_mkm2": 2.1130588200766107,
+          "rmse_mkm2": 2.8564919660708052,
+          "n_target_dates": 115,
+          "coverage80": 0.6956521739130435,
+          "mean_width80_mkm2": 6.245014771689539
+        },
+        {
+          "method": "bolt",
+          "horizon_day": 3,
+          "n_pairs": 115,
+          "mae_mkm2": 2.243427842233492,
+          "rmse_mkm2": 2.9575008587664535,
+          "n_target_dates": 115,
+          "coverage80": 0.7652173913043478,
+          "mean_width80_mkm2": 7.159554392228956
+        },
+        {
+          "method": "persistence",
+          "horizon_day": 7,
+          "n_pairs": 115,
+          "mae_mkm2": 2.8572173913043475,
+          "rmse_mkm2": 3.769475571874226,
+          "n_target_dates": 115
+        },
+        {
+          "method": "seasonal",
+          "horizon_day": 7,
+          "n_pairs": 115,
+          "mae_mkm2": 4.250304347826087,
+          "rmse_mkm2": 5.26964793395404,
+          "n_target_dates": 115
+        },
+        {
+          "method": "chronos",
+          "horizon_day": 7,
+          "n_pairs": 115,
+          "mae_mkm2": 3.2904925122209217,
+          "rmse_mkm2": 4.314972858095877,
+          "n_target_dates": 115,
+          "coverage80": 0.7043478260869566,
+          "mean_width80_mkm2": 9.16011942262235
+        },
+        {
+          "method": "bolt",
+          "horizon_day": 7,
+          "n_pairs": 115,
+          "mae_mkm2": 3.0553457050997275,
+          "rmse_mkm2": 4.110687161017875,
+          "n_target_dates": 115,
+          "coverage80": 0.808695652173913,
+          "mean_width80_mkm2": 9.702268729520881
+        }
+      ]
+    }
+  },
+  "input": {
+    "file": "nasa_area_2005_2025.csv",
+    "sha256": "48f7c8e3ad4115c7521532b5d3a9753c41f7bce196b4d573c7dec2f99be3aaa7"
+  }
+}
